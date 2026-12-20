@@ -1,6 +1,6 @@
-# GURUSHOTS GRG AUTOVOTER - ANDROID
+# GuruShots Auto Voter for Android
 
-GRG AutoVoter V2 is an Android application designed to help GuruShots users manage voting through a simple, mobile-friendly interface.
+GuruShots Auto Voter is an Android app for manually managing and voting in GuruShots challenges. It provides a simple, mobile-friendly challenge list with user-initiated, one-shot voting.
 
 ## Features
 
