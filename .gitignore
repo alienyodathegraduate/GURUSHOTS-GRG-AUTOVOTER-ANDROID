@@ -1,0 +1,28 @@
+# Android / Gradle
+.gradle/
+**/.gradle/
+build/
+**/build/
+local.properties
+
+# Android build outputs
+*.apk
+*.aab
+
+# Signing files and credentials
+*.jks
+*.keystore
+key.properties
+**/key.properties
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+# Local icon resource archive
+GRG_AutoVoter_V2_Android_Icon_Resources.zip
